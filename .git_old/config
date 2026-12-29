@@ -1,0 +1,13 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[user]
+	name = lithiya186
+	email = lithiyas@karunya.edu.in
+[remote "origin"]
+	url = https://github.com/lithiya186/graph-aware-swat-security.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
